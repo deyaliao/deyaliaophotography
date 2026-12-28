@@ -227,6 +227,11 @@
   var home = $("#home-scatter");
   if (home) {
     var photos = shuffle(DATA.home, rng(Math.floor(Math.random() * 1e9)));
+    // some photos always show somewhere in the first two rows (rows of 3 on laptops, 1-2 on phones)
+    photos.filter(function (p) { return p.early; }).forEach(function (p) {
+      photos.splice(photos.indexOf(p), 1);
+      photos.splice(Math.floor(Math.random() * (MOBILE.matches ? 2 : 6)), 0, p);
+    });
     // some photos shouldn't open the page: swap them out of the top row
     for (var a = 0, b = 3; a < 3 && a < photos.length; a++) {
       if (!photos[a].notfirst) continue;
@@ -240,7 +245,8 @@
       if (!(isLand(photos[r]) && isLand(photos[r + 1]) && isLand(photos[r + 2]))) continue;
       for (var c = r + 3; c < photos.length; c++) {
         if (isLand(photos[c]) || (r === 0 && photos[c].notfirst)) continue;
-        var u = photos[r + 2]; photos[r + 2] = photos[c]; photos[c] = u; break;
+        var k = photos[r + 2].early ? (photos[r + 1].early ? r : r + 1) : r + 2;   // keep early photos in place
+        var u = photos[k]; photos[k] = photos[c]; photos[c] = u; break;
       }
     }
     scatter(home, photos, function (p, idx, sizes) {
@@ -372,6 +378,16 @@
         .finally(function () { btn.disabled = false; });
     });
   }
+
+  /* ---------- booking: FAQ (one answer open at a time) ---------- */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll(".faq-item"));
+  faqItems.forEach(function (item) {
+    item.querySelector(".faq-q").addEventListener("click", function () {
+      var wasOpen = item.classList.contains("open");
+      faqItems.forEach(function (n) { n.classList.remove("open"); n.querySelector(".faq-q").setAttribute("aria-expanded", "false"); });
+      if (!wasOpen) { item.classList.add("open"); item.querySelector(".faq-q").setAttribute("aria-expanded", "true"); }
+    });
+  });
 
   function applyLang() {
     // the Chinese font is large: only fetch it when the page is in Chinese

@@ -203,6 +203,21 @@ footer { padding: 48px var(--gutter) 32px; font-size: 12px; color: var(--muted);
   .hero { padding-top: 0; }          /* tagline sits closer to the nav on laptops */
 }
 
+/* ---------- booking: FAQ (simple tap-to-open list, same width as the form) ---------- */
+.contact h2 { margin-bottom: 16px; }
+.faq { margin-top: 72px; }
+.faq-q {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 16px; width: 100%;
+  padding: 14px 0 10px; background: none; border: 0; border-bottom: 1px solid #d9d3ca;
+  font: inherit; color: var(--ink); text-align: left; cursor: pointer;
+}
+.faq-q .n { color: var(--muted); margin-right: 4px; }
+.faq-q .arrow { color: var(--muted); transition: transform .2s; }
+.faq-item.open .faq-q .arrow { transform: rotate(90deg); }
+.faq-a { display: none; padding: 12px 0 6px; }
+.faq-a p { margin: 0; }
+.faq-item.open .faq-a { display: block; }
+
 /* phone: tighter space around the home tagline (kept last so it wins) */
 @media (max-width: 760px) {
   .brand { font-size: 29px; }

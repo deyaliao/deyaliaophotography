@@ -72,6 +72,22 @@ window.SITE_DATA = {
    "h": 1100
   },
   {
+   "src": "img/home/r1-02418-0005",
+   "w": 1100,
+   "h": 743,
+   "early": true
+  },
+  {
+   "src": "img/home/r1-02418-0009",
+   "w": 743,
+   "h": 1100
+  },
+  {
+   "src": "img/home/r1-02418-0013",
+   "w": 743,
+   "h": 1100
+  },
+  {
    "src": "img/home/dsc0756",
    "w": 733,
    "h": 1100
@@ -108,11 +124,6 @@ window.SITE_DATA = {
    "notfirst": true
   },
   {
-   "src": "img/home/dsc1523",
-   "w": 1100,
-   "h": 733
-  },
-  {
    "src": "img/home/dsc1532",
    "w": 1100,
    "h": 733
@@ -126,12 +137,6 @@ window.SITE_DATA = {
    "src": "img/home/dsc7004",
    "w": 733,
    "h": 1100
-  },
-  {
-   "src": "img/home/dsc7312",
-   "w": 1100,
-   "h": 733,
-   "notfirst": true
   },
   {
    "src": "img/home/dsc7466",
@@ -227,6 +232,396 @@ window.SITE_DATA = {
   }
  ],
  "galleries": [
+  {
+   "slug": "kyu-missa",
+   "name": "kyu + missa",
+   "type": "engagement",
+   "location": "gas works park",
+   "cover": {
+    "src": "img/galleries/kyu-missa/dsc1083",
+    "w": 733,
+    "h": 1100
+   },
+   "note": "digital + 35 mm film",
+   "note_zh": "\u6570\u7801 + 35mm \u80f6\u7247",
+   "photos": [
+    {
+     "src": "img/galleries/kyu-missa/dsc0865",
+     "w": 733,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc0832",
+     "w": 1100,
+     "h": 733
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc0910",
+     "w": 733,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc1174",
+     "w": 733,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/r1-02418-0011",
+     "w": 743,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/r1-02418-0002",
+     "w": 743,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/r1-02418-0003",
+     "w": 743,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc1075",
+     "w": 495,
+     "h": 743
+    },
+    {
+     "src": "img/galleries/kyu-missa/r1-02418-0007",
+     "w": 1100,
+     "h": 743
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc1200",
+     "w": 733,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc1156",
+     "w": 733,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc0735",
+     "w": 733,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc0998",
+     "w": 733,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/r1-02418-0005",
+     "w": 1100,
+     "h": 743
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc0847",
+     "w": 733,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc1094",
+     "w": 733,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/r1-02418-0012",
+     "w": 1100,
+     "h": 743
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc0984",
+     "w": 733,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc1225",
+     "w": 733,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc0801",
+     "w": 733,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc1078",
+     "w": 1100,
+     "h": 733
+    },
+    {
+     "src": "img/galleries/kyu-missa/r1-02418-0009",
+     "w": 743,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc0870",
+     "w": 733,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc1085",
+     "w": 733,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc0756",
+     "w": 733,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc1032",
+     "w": 733,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc0793",
+     "w": 733,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc0855",
+     "w": 733,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc1096",
+     "w": 733,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/r1-02418-0013",
+     "w": 743,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc1017",
+     "w": 733,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc1242",
+     "w": 733,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc0821",
+     "w": 733,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc1083",
+     "w": 733,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/r1-02418-0010",
+     "w": 743,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc0898",
+     "w": 733,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc1184",
+     "w": 733,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc0766",
+     "w": 733,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc1051",
+     "w": 733,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/r1-02418-0006",
+     "w": 743,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc0860",
+     "w": 733,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc1133",
+     "w": 733,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc0715",
+     "w": 733,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/kyu-missa/dsc1015",
+     "w": 733,
+     "h": 1100
+    }
+   ]
+  },
+  {
+   "slug": "vic-dan",
+   "name": "vic + dan",
+   "type": "couples",
+   "location": "seattle chinatown",
+   "cover": {
+    "src": "img/galleries/vic-dan/dsc00096",
+    "w": 734,
+    "h": 1100
+   },
+   "note": "",
+   "note_zh": "",
+   "photos": [
+    {
+     "src": "img/galleries/vic-dan/dsc00692",
+     "w": 734,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/vic-dan/dsc00243",
+     "w": 734,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/vic-dan/dsc00229",
+     "w": 734,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/vic-dan/dsc00554",
+     "w": 734,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/vic-dan/dsc00079",
+     "w": 734,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/vic-dan/dsc00461",
+     "w": 734,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/vic-dan/dsc00705",
+     "w": 734,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/vic-dan/dsc00526",
+     "w": 734,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/vic-dan/dsc00065",
+     "w": 734,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/vic-dan/dsc00389",
+     "w": 734,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/vic-dan/dsc00028",
+     "w": 734,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/vic-dan/dsc00684",
+     "w": 734,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/vic-dan/dsc00469",
+     "w": 734,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/vic-dan/dsc00519",
+     "w": 734,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/vic-dan/dsc00048",
+     "w": 734,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/vic-dan/dsc00376",
+     "w": 1100,
+     "h": 734
+    },
+    {
+     "src": "img/galleries/vic-dan/dsc00190",
+     "w": 734,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/vic-dan/dsc00493",
+     "w": 734,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/vic-dan/dsc00320",
+     "w": 734,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/vic-dan/dsc00040",
+     "w": 734,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/vic-dan/dsc00566",
+     "w": 734,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/vic-dan/dsc00120",
+     "w": 734,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/vic-dan/dsc00217",
+     "w": 734,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/vic-dan/dsc00032",
+     "w": 734,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/vic-dan/dsc00255",
+     "w": 1100,
+     "h": 734
+    },
+    {
+     "src": "img/galleries/vic-dan/dsc00564",
+     "w": 734,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/vic-dan/dsc00096",
+     "w": 734,
+     "h": 1100
+    },
+    {
+     "src": "img/galleries/vic-dan/dsc00473",
+     "w": 734,
+     "h": 1100
+    }
+   ]
+  },
   {
    "slug": "caitlin-dane",
    "name": "caitlin + dane",
@@ -424,346 +819,6 @@ window.SITE_DATA = {
      "src": "img/galleries/caitlin-dane/dsc01261",
      "w": 734,
      "h": 1100
-    }
-   ]
-  },
-  {
-   "slug": "vic-dan",
-   "name": "vic + dan",
-   "type": "couples",
-   "location": "seattle chinatown",
-   "cover": {
-    "src": "img/galleries/vic-dan/dsc00096",
-    "w": 734,
-    "h": 1100
-   },
-   "note": "",
-   "note_zh": "",
-   "photos": [
-    {
-     "src": "img/galleries/vic-dan/dsc00692",
-     "w": 734,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/vic-dan/dsc00243",
-     "w": 734,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/vic-dan/dsc00229",
-     "w": 734,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/vic-dan/dsc00554",
-     "w": 734,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/vic-dan/dsc00079",
-     "w": 734,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/vic-dan/dsc00461",
-     "w": 734,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/vic-dan/dsc00705",
-     "w": 734,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/vic-dan/dsc00526",
-     "w": 734,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/vic-dan/dsc00065",
-     "w": 734,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/vic-dan/dsc00389",
-     "w": 734,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/vic-dan/dsc00028",
-     "w": 734,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/vic-dan/dsc00684",
-     "w": 734,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/vic-dan/dsc00469",
-     "w": 734,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/vic-dan/dsc00519",
-     "w": 734,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/vic-dan/dsc00048",
-     "w": 734,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/vic-dan/dsc00376",
-     "w": 1100,
-     "h": 734
-    },
-    {
-     "src": "img/galleries/vic-dan/dsc00190",
-     "w": 734,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/vic-dan/dsc00493",
-     "w": 734,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/vic-dan/dsc00320",
-     "w": 734,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/vic-dan/dsc00040",
-     "w": 734,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/vic-dan/dsc00566",
-     "w": 734,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/vic-dan/dsc00120",
-     "w": 734,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/vic-dan/dsc00217",
-     "w": 734,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/vic-dan/dsc00032",
-     "w": 734,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/vic-dan/dsc00255",
-     "w": 1100,
-     "h": 734
-    },
-    {
-     "src": "img/galleries/vic-dan/dsc00564",
-     "w": 734,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/vic-dan/dsc00096",
-     "w": 734,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/vic-dan/dsc00473",
-     "w": 734,
-     "h": 1100
-    }
-   ]
-  },
-  {
-   "slug": "kyu-missa",
-   "name": "kyu + missa",
-   "type": "engagement",
-   "location": "gas works park",
-   "cover": {
-    "src": "img/galleries/kyu-missa/dsc1083",
-    "w": 733,
-    "h": 1100
-   },
-   "note": "",
-   "note_zh": "",
-   "photos": [
-    {
-     "src": "img/galleries/kyu-missa/dsc1017",
-     "w": 733,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc0801",
-     "w": 733,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc0910",
-     "w": 733,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc1096",
-     "w": 733,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc1083",
-     "w": 733,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc0898",
-     "w": 733,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc1094",
-     "w": 733,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc0860",
-     "w": 733,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc1133",
-     "w": 733,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc0756",
-     "w": 733,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc0984",
-     "w": 733,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc1156",
-     "w": 733,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc0832",
-     "w": 1100,
-     "h": 733
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc1200",
-     "w": 733,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc1242",
-     "w": 733,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc0870",
-     "w": 733,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc1051",
-     "w": 733,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc0793",
-     "w": 733,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc1015",
-     "w": 733,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc1184",
-     "w": 733,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc0855",
-     "w": 733,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc1078",
-     "w": 1100,
-     "h": 733
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc0735",
-     "w": 733,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc0715",
-     "w": 733,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc0821",
-     "w": 733,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc1032",
-     "w": 733,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc1225",
-     "w": 733,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc0865",
-     "w": 733,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc1085",
-     "w": 733,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc0766",
-     "w": 733,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc0998",
-     "w": 733,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc1174",
-     "w": 733,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc0847",
-     "w": 733,
-     "h": 1100
-    },
-    {
-     "src": "img/galleries/kyu-missa/dsc1075",
-     "w": 495,
-     "h": 743
     }
    ]
   },

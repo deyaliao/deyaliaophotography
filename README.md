@@ -8,7 +8,7 @@ galleries/<x>/   one folder per couple, original photos     (not published)
 deya.jpg, background.jpg   about-page photos                (not published)
 build.py         makes web-sized copies -> docs/img + docs/assets/data.js
 docs/            the website (this is what GitHub Pages serves)
-  index.html  galleries.html  gallery.html  packages.html  contact.html  about.html
+  index.html  galleries.html  gallery.html  packages.html  booking.html  about.html
   assets/style.css  assets/main.js  assets/data.js
 ```
 
@@ -19,7 +19,7 @@ docs/            the website (this is what GitHub Pages serves)
 3. Optional: pick a gallery's cover photo or the gallery order in `COVERS` / `GALLERY_ORDER` at the top of `build.py`.
 4. Commit and push. The site updates in about a minute.
 
-Package photos and the contact-page photo are set directly in `packages.html` and `contact.html` (search for `img/home/`).
+Package photos and the contact-page photo are set directly in `packages.html` and `booking.html` (search for `img/home/`).
 
 ## Preview locally
 
@@ -31,7 +31,7 @@ Then open http://localhost:8000.
 ## Contact form (Formspree)
 
 1. In Formspree, create a new form that sends to your email and copy its ID (the part after `/f/`).
-2. In `docs/contact.html`, replace `YOUR_FORM_ID` in `action="https://formspree.io/f/YOUR_FORM_ID"`.
+2. In `docs/booking.html`, replace `YOUR_FORM_ID` in `action="https://formspree.io/f/YOUR_FORM_ID"`.
 3. In the Formspree form settings, add `deyaliaophoto.com` under allowed domains.
 
 The form submits in the background: visitors never leave the site and see a "thank you, <name>!" message. Each email's subject reads like "New wedding inquiry: Anna Lee & Ben Park", and Reply goes straight to the couple.

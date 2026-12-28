@@ -67,6 +67,7 @@ GALLERY_LOCATIONS = {
 # Optional extra line under the location: (english, chinese).
 GALLERY_NOTES = {
     "meghan + marco": ("digital + 35 mm film", "数码 + 35mm 胶片"),
+    "kyu + missa": ("digital + 35 mm film", "数码 + 35mm 胶片"),
 }
 
 # Optional: photos shown first (the top row) on a gallery page, in this order.
@@ -83,7 +84,7 @@ GALLERY_EARLY = {
 }
 
 # Optional: order of galleries. Unlisted galleries are appended alphabetically.
-GALLERY_ORDER = ["caitlin + dane", "vic + dan", "kyu + missa", "meghan + marco", "christian + linh"]
+GALLERY_ORDER = ["kyu + missa", "vic + dan", "caitlin + dane", "meghan + marco", "christian + linh"]
 
 
 def slugify(name: str) -> str:
@@ -286,6 +287,9 @@ def arrange(paths, ratios, pinned=(), early=()):
 # home photos that should never open the page (kept out of the top row)
 HOME_NOT_FIRST = {"j.jpg", "_DSC1200.jpg", "_DSC7639.jpg", "c.jpg", "_DSC8886.jpg", "_DSC7312.jpg", "_DSC8730.jpg"}
 
+# home photos that always show within the first two rows
+HOME_EARLY = {"R1-02418-0005.jpg"}
+
 
 def main():
     force = "--force" in sys.argv
@@ -331,7 +335,8 @@ def main():
     for src, rel_dir, stem in plan:
         by_dir.setdefault(rel_dir, []).append((Path(src).name, photo_entry(rel_dir, stem, sizes[src])))
 
-    data["home"] = [dict(e, notfirst=True) if n in HOME_NOT_FIRST else e for n, e in by_dir.get("home", [])]
+    data["home"] = [dict(e, notfirst=True) if n in HOME_NOT_FIRST else dict(e, early=True) if n in HOME_EARLY else e
+                    for n, e in by_dir.get("home", [])]
     data["travels"] = [e for _, e in by_dir.get("travels", [])]
     data["about"] = {Path(n).stem: e for n, e in by_dir.get("about", [])}
     for g in galleries:
