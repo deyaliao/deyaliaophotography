@@ -310,7 +310,7 @@
     var g = DATA.galleries[gi];
     document.title = g.name + " · deya liao photography";
     var md = $('meta[name="description"]');
-    if (md && g.alt) md.setAttribute("content", g.alt.charAt(0).toUpperCase() + g.alt.slice(1) + ". Seattle wedding & engagement photography on digital and 35mm film.");
+    if (md && g.alt) md.setAttribute("content", g.alt.charAt(0).toUpperCase() + g.alt.slice(1) + ". Seattle wedding and engagement photography on digital and 35mm film.");
     $("#gallery-title").textContent = g.name;
     $("#gallery-location").textContent = g.location || "";
     var note = $("#gallery-note");
