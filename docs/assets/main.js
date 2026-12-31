@@ -250,7 +250,7 @@
       }
     }
     scatter(home, photos, function (p, idx, sizes) {
-      var d = el("div", { class: "zoomable" }, [img(p, sizes, "Photo by Deya Liao")]);
+      var d = el("div", { class: "zoomable" }, [img(p, sizes, p.alt || "Photo by Deya Liao")]);
       d.addEventListener("click", function () { openLightbox(photos, idx); });
       return d;
     }, { counts: [3], three: true });
@@ -287,14 +287,14 @@
   if (gScatter) {
     var card = function (g, sizes) {
       return el("a", { href: "gallery.html?g=" + g.slug }, [
-        el("div", { class: "frame" }, [img(g.cover, sizes, g.name)]),
+        el("div", { class: "frame" }, [img(g.cover, sizes, g.alt || g.name)]),
         el("div", { class: "cap" }, [el("span", { text: g.name }), el("span", { text: g.type || "", "data-zh": TYPE_ZH[g.type] || g.type || "" })])
       ]);
     };
     stagger(gScatter, DATA.galleries, function (g) { return card(g, "28vw"); });
     DATA.galleries.forEach(function (g) {
       var a = el("a", { href: "gallery.html?g=" + g.slug }, [
-        img(g.cover, "100vw", g.name),
+        img(g.cover, "100vw", g.alt || g.name),
         el("div", { class: "cap" }, [el("span", { text: g.name }), el("span", { text: g.type || "", "data-zh": TYPE_ZH[g.type] || g.type || "" })])
       ]);
       gList.appendChild(a); reveal(a);
@@ -309,6 +309,8 @@
     if (gi < 0) { location.replace("galleries.html"); return; }
     var g = DATA.galleries[gi];
     document.title = g.name + " · deya liao photography";
+    var md = $('meta[name="description"]');
+    if (md && g.alt) md.setAttribute("content", g.alt.charAt(0).toUpperCase() + g.alt.slice(1) + ". Seattle wedding & engagement photography on digital and 35mm film.");
     $("#gallery-title").textContent = g.name;
     $("#gallery-location").textContent = g.location || "";
     var note = $("#gallery-note");
@@ -318,7 +320,7 @@
     // photos go left to right into the shortest column, so the first ones form the top row
     // (build.py models this exact layout when it keeps look-alike shots apart)
     var tiles = photos.map(function (p, idx) {
-      var im = img(p, "(max-width: 760px) 100vw, 25vw", g.name);
+      var im = img(p, "(max-width: 760px) 100vw, 25vw", g.alt || g.name);
       im.classList.add("zoomable");
       im.addEventListener("click", function () { openLightbox(photos, idx); });
       return im;

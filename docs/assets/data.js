@@ -4,198 +4,236 @@ window.SITE_DATA = {
   {
    "src": "img/home/000005860007",
    "w": 729,
-   "h": 1100
+   "h": 1100,
+   "alt": "Seattle wedding and engagement photography by Deya Liao"
   },
   {
    "src": "img/home/000005860012",
    "w": 1100,
-   "h": 729
+   "h": 729,
+   "alt": "Seattle wedding and engagement photography by Deya Liao"
   },
   {
    "src": "img/home/000005860025",
    "w": 1100,
-   "h": 729
+   "h": 729,
+   "alt": "Seattle wedding and engagement photography by Deya Liao"
   },
   {
    "src": "img/home/493",
    "w": 733,
-   "h": 1100
+   "h": 1100,
+   "alt": "Seattle wedding and engagement photography by Deya Liao"
   },
   {
    "src": "img/home/dsc00096",
    "w": 734,
-   "h": 1100
+   "h": 1100,
+   "alt": "Seattle wedding and engagement photography by Deya Liao"
   },
   {
    "src": "img/home/dsc00255",
    "w": 1100,
-   "h": 734
+   "h": 734,
+   "alt": "Seattle wedding and engagement photography by Deya Liao"
   },
   {
    "src": "img/home/dsc00389",
    "w": 734,
-   "h": 1100
+   "h": 1100,
+   "alt": "Seattle wedding and engagement photography by Deya Liao"
   },
   {
    "src": "img/home/dsc00684",
    "w": 734,
-   "h": 1100
+   "h": 1100,
+   "alt": "Seattle wedding and engagement photography by Deya Liao"
   },
   {
    "src": "img/home/dsc00705",
    "w": 734,
-   "h": 1100
+   "h": 1100,
+   "alt": "Seattle wedding and engagement photography by Deya Liao"
   },
   {
    "src": "img/home/dsc00721",
    "w": 734,
-   "h": 1100
+   "h": 1100,
+   "alt": "Seattle wedding and engagement photography by Deya Liao"
   },
   {
    "src": "img/home/dsc01041",
    "w": 734,
-   "h": 1100
+   "h": 1100,
+   "alt": "Seattle wedding and engagement photography by Deya Liao"
   },
   {
    "src": "img/home/dsc01210",
    "w": 734,
-   "h": 1100
+   "h": 1100,
+   "alt": "Seattle wedding and engagement photography by Deya Liao"
   },
   {
    "src": "img/home/dsc01239",
    "w": 734,
-   "h": 1100
+   "h": 1100,
+   "alt": "Seattle wedding and engagement photography by Deya Liao"
   },
   {
    "src": "img/home/dsc01273",
    "w": 734,
-   "h": 1100
+   "h": 1100,
+   "alt": "Seattle wedding and engagement photography by Deya Liao"
   },
   {
    "src": "img/home/r1-02418-0005",
    "w": 1100,
    "h": 743,
+   "alt": "Seattle wedding and engagement photography by Deya Liao",
    "early": true
   },
   {
    "src": "img/home/r1-02418-0009",
    "w": 743,
-   "h": 1100
+   "h": 1100,
+   "alt": "Seattle wedding and engagement photography by Deya Liao"
   },
   {
    "src": "img/home/r1-02418-0013",
    "w": 743,
-   "h": 1100
+   "h": 1100,
+   "alt": "Seattle wedding and engagement photography by Deya Liao"
   },
   {
    "src": "img/home/dsc0756",
    "w": 733,
-   "h": 1100
+   "h": 1100,
+   "alt": "Seattle wedding and engagement photography by Deya Liao"
   },
   {
    "src": "img/home/dsc0766",
    "w": 733,
-   "h": 1100
+   "h": 1100,
+   "alt": "Seattle wedding and engagement photography by Deya Liao"
   },
   {
    "src": "img/home/dsc0865",
    "w": 733,
-   "h": 1100
+   "h": 1100,
+   "alt": "Seattle wedding and engagement photography by Deya Liao"
   },
   {
    "src": "img/home/dsc1075",
    "w": 495,
-   "h": 743
+   "h": 743,
+   "alt": "Seattle wedding and engagement photography by Deya Liao"
   },
   {
    "src": "img/home/dsc1078",
    "w": 1100,
-   "h": 733
+   "h": 733,
+   "alt": "Seattle wedding and engagement photography by Deya Liao"
   },
   {
    "src": "img/home/dsc1096",
    "w": 733,
-   "h": 1100
+   "h": 1100,
+   "alt": "Seattle wedding and engagement photography by Deya Liao"
   },
   {
    "src": "img/home/dsc1200",
    "w": 733,
    "h": 1100,
+   "alt": "Seattle wedding and engagement photography by Deya Liao",
    "notfirst": true
   },
   {
    "src": "img/home/dsc1532",
    "w": 1100,
-   "h": 733
+   "h": 733,
+   "alt": "Seattle wedding and engagement photography by Deya Liao"
   },
   {
    "src": "img/home/dsc2087",
    "w": 1100,
-   "h": 733
+   "h": 733,
+   "alt": "Seattle wedding and engagement photography by Deya Liao"
   },
   {
    "src": "img/home/dsc7004",
    "w": 733,
-   "h": 1100
+   "h": 1100,
+   "alt": "Seattle wedding and engagement photography by Deya Liao"
   },
   {
    "src": "img/home/dsc7466",
    "w": 733,
-   "h": 1100
+   "h": 1100,
+   "alt": "Seattle wedding and engagement photography by Deya Liao"
   },
   {
    "src": "img/home/dsc7543",
    "w": 733,
-   "h": 1100
+   "h": 1100,
+   "alt": "Seattle wedding and engagement photography by Deya Liao"
   },
   {
    "src": "img/home/dsc7577",
    "w": 733,
-   "h": 1100
+   "h": 1100,
+   "alt": "Seattle wedding and engagement photography by Deya Liao"
   },
   {
    "src": "img/home/dsc7639",
    "w": 1100,
    "h": 733,
+   "alt": "Seattle wedding and engagement photography by Deya Liao",
    "notfirst": true
   },
   {
    "src": "img/home/dsc8730",
    "w": 733,
    "h": 1100,
+   "alt": "Seattle wedding and engagement photography by Deya Liao",
    "notfirst": true
   },
   {
    "src": "img/home/dsc8770",
    "w": 1100,
-   "h": 733
+   "h": 733,
+   "alt": "Seattle wedding and engagement photography by Deya Liao"
   },
   {
    "src": "img/home/dsc8826",
    "w": 733,
-   "h": 1100
+   "h": 1100,
+   "alt": "Seattle wedding and engagement photography by Deya Liao"
   },
   {
    "src": "img/home/dsc8886",
    "w": 733,
    "h": 1100,
+   "alt": "Seattle wedding and engagement photography by Deya Liao",
    "notfirst": true
   },
   {
    "src": "img/home/c",
    "w": 733,
    "h": 1100,
+   "alt": "Seattle wedding and engagement photography by Deya Liao",
    "notfirst": true
   },
   {
    "src": "img/home/h",
    "w": 733,
-   "h": 1100
+   "h": 1100,
+   "alt": "Seattle wedding and engagement photography by Deya Liao"
   },
   {
    "src": "img/home/j",
    "w": 733,
    "h": 1100,
+   "alt": "Seattle wedding and engagement photography by Deya Liao",
    "notfirst": true
   }
  ],
@@ -242,6 +280,7 @@ window.SITE_DATA = {
     "w": 733,
     "h": 1100
    },
+   "alt": "kyu + missa engagement session at Gas Works Park, Seattle, photographed by Deya Liao",
    "note": "digital + 35 mm film",
    "note_zh": "\u6570\u7801 + 35mm \u80f6\u7247",
    "photos": [
@@ -477,6 +516,7 @@ window.SITE_DATA = {
     "w": 734,
     "h": 1100
    },
+   "alt": "vic + dan couples session at Seattle Chinatown, photographed by Deya Liao",
    "note": "",
    "note_zh": "",
    "photos": [
@@ -632,6 +672,7 @@ window.SITE_DATA = {
     "w": 734,
     "h": 1100
    },
+   "alt": "caitlin + dane couples session at Green Lake Park, Seattle, photographed by Deya Liao",
    "note": "",
    "note_zh": "",
    "photos": [
@@ -832,6 +873,7 @@ window.SITE_DATA = {
     "w": 729,
     "h": 1100
    },
+   "alt": "meghan + marco elopement at NYC City Hall, New York, photographed by Deya Liao",
    "note": "digital + 35 mm film",
    "note_zh": "\u6570\u7801 + 35mm \u80f6\u7247",
    "photos": [
@@ -1457,6 +1499,7 @@ window.SITE_DATA = {
     "w": 733,
     "h": 1100
    },
+   "alt": "christian + linh engagement session at Brackett's Landing North, Edmonds, WA, photographed by Deya Liao",
    "note": "",
    "note_zh": "",
    "photos": [
